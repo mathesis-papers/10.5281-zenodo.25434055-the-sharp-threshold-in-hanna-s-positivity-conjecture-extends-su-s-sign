@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign/",
+  "slides": [],
+  "version": 2,
+  "visualizations": [],
+  "work": "hanna-a281186-real-exponent-refutation"
+}

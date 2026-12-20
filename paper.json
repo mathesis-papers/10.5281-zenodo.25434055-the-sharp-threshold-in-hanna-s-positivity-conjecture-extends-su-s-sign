@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 75451,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "dd867e373e400829384c7a7da1abc364e70acd7c68ca7549a62db476a187394a",
+      "sha256": "dd867e373e400829384c7a7da1abc364e70acd7c68ca7549a62db476a187394a"
+    },
+    "source": {
+      "bytes": 9587,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "13d1ea173b56dcbc1c6a7e27513058b0c2a1bba8b46910610f3f984cfb1e7a38",
+      "sha256": "13d1ea173b56dcbc1c6a7e27513058b0c2a1bba8b46910610f3f984cfb1e7a38"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "Extending Su’s analysis of a related series (23 November 2026, Proposition 10), we correct the threshold in Hanna’s conjecture (OEIS A281186, revision 10, Comments) by comparing two real endpoints. All coefficients are nonnegative exactly for t ≥ τ, where τ is the unique solution of exp(τ−1) = 2τ above 1. The same threshold holds for every positive real power of the solution. At the proposed endpoint 8/3, the first negative coefficient occurs in degree 720.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "3edfd529a05b4ce8bd3ac066904fe2c56ad0035c",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S1/Recurrence/Algebraic/HannaRealExponentPositivityRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 75451,
+      "sha256": "dd867e373e400829384c7a7da1abc364e70acd7c68ca7549a62db476a187394a",
+      "url": "/api/v1/collected-papers/hanna-a281186-real-exponent-refutation/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T00:51:31.608988814Z",
+    "record": "hanna-a281186-real-exponent-refutation",
+    "repository_name": "10.5281-zenodo.25434055-the-sharp-threshold-in-hanna-s-positivity-conjecture-extends-su-s-sign",
+    "source": {
+      "bytes": 9587,
+      "sha256": "13d1ea173b56dcbc1c6a7e27513058b0c2a1bba8b46910610f3f984cfb1e7a38",
+      "url": "/api/v1/collected-papers/hanna-a281186-real-exponent-refutation/files/source?version=2"
+    },
+    "title": "The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T00:51:31.608988814Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "hanna-a281186-real-exponent-refutation"
+  }
+}

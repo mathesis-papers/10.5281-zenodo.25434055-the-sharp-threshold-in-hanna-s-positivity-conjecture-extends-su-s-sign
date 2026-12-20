@@ -1,0 +1,23 @@
+{
+  "id": "hanna-a281186-real-exponent-refutation",
+  "revision": 2,
+  "problem_ids": [
+    "hanna-a281186-real-exponent-refutation"
+  ],
+  "topic": "Hanna's real-exponent coefficient nonnegativity conjecture in OEIS A281186",
+  "title": "The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Extending Su’s analysis of a related series (23 November 2026, Proposition 10), we correct the threshold in Hanna’s conjecture (OEIS A281186, revision 10, Comments) by comparing two real endpoints. All coefficients are nonnegative exactly for t ≥ τ, where τ is the unique solution of exp(τ−1) = 2τ above 1. The same threshold holds for every positive real power of the solution. At the proposed endpoint 8/3, the first negative coefficient occurs in degree 720.",
+  "summary": "A residue formula gives strict positivity in every positive degree for log G and G^b for b > 0 at and above the sharp threshold. Below it, a negative real singularity forces infinitely many negative coefficients. For the scaled equation with exponents m > 0 and k, the criterion is k ≥ mτ. The pinned Lean theorem refutes the proposed threshold, and an integer calculation establishes the first failure at t = 8/3.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S1/Recurrence/Algebraic/HannaRealExponentPositivityRefutation.lean"
+}

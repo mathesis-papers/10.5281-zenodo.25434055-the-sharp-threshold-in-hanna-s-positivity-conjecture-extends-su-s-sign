@@ -1,0 +1,167 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Formal power series; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Extending Su's analysis of a related series (23 November 2026, \cite[Proposition 10]{su}), we correct the threshold in Hanna's conjecture (OEIS A281186, revision 10, Comments) by comparing two real endpoints.
+All coefficients are nonnegative exactly for $t\ge\tau$, where $\tau$ is the unique solution of $e^{\tau-1}=2\tau$ in $(1,\infty)$.
+The same threshold holds for every positive real power of the solution.
+At the proposed endpoint $8/3$, the first negative coefficient occurs in degree $720$.
+\end{abstract}
+
+\section{The positivity question}
+For real $t$, Hanna \cite{hanna} conjectured that the solution of
+\begin{equation}\label{source}
+ G(x)=\exp\!\left(\frac{1}{G(x)}\int_0^x G(s)^t\,ds\right)
+\end{equation}
+has only nonnegative coefficients if and only if $t\ge 8/3$. The true threshold is slightly larger. Even hundreds of positive terms can conceal a singularity on the negative axis. Its distance from zero, compared with the range of the map inverted below on the positive axis, determines the answer.
+
+Su \cite[pp.~10--12]{su} studied the series $H$ of OEIS A232692 \cite{related}. It satisfies $H(x)^3=G(3x)$ at $t=8/3$, as shown below. Su's square-root expansion for $H$ already implies failure of nonnegativity here. Cubing preserves the singularity since the limiting value is nonzero, and the positive axis is regular out to a greater distance. The argument below proves this obstruction for the entire range below the threshold. In the opposite direction we need control of every coefficient, including at equality.
+
+Take $G\in 1+x\mathbb R[[x]]$, $G^b=\exp(b\log G)$ and the primitive with zero constant term. Write $[x^n]$ for ordinary coefficient extraction. Define $\tau$ by
+\[
+ \tau>1,\qquad e^{\tau-1}=2\tau .
+\]
+Indeed $e^{t-1}/t$ increases strictly from $1$ to infinity on $[1,\infty)$ by differentiation. We have $8/3<\tau<3$. The exponential series gives
+\[
+ e^{5/3}\le\sum_{k=0}^6\frac{(5/3)^k}{k!}
+       +\frac{(5/3)^7}{7!(1-5/24)}<\frac{16}{3},
+\]
+since successive terms from degree seven have ratio at most $5/24$. The terms of $e^2$ through degree three already sum to more than six.
+
+\begin{theorem}\label{main}
+For every real $t$, equation \eqref{source} has a unique solution. For each $b>0$, both $\log G$ and $G^b$ have strictly positive coefficients in every positive degree if $t\ge\tau$. If $t<\tau$, each of these series has infinitely many negative coefficients.
+\end{theorem}
+
+\paragraph{Inversion.}
+Put $y=\log G$ and $a=t-1$. Taking logarithms and differentiating $G\log G=\int_0^xG(s)^t\,ds$ gives $G'(1+\log G)=G^t$, the Formula in \cite{hanna} at $t=8/3$. Thus
+\begin{equation}\label{inverse}
+ (1+y)y'=e^{ay},\qquad F_t(y)=x,\qquad
+ F_t(u)=\int_0^u(1+s)e^{-as}\,ds .
+\end{equation}
+The chain rule and $y(0)=0$ make these steps reversible. Since $F_t'(0)=1$, its analytic inverse at zero is also its unique formal inverse (each successive unknown coefficient enters with multiplier one). Lagrange inversion \cite[Theorem 2.1.1]{gessel} gives individual coefficients. To control all their signs, we integrate along curves on which the inverse equation is real.
+
+\section{The two real endpoints}
+On $(-1,\infty)$ the function $F_t$ is strictly increasing with nonzero derivative. Write $-R=F_t(-1)<0$ and $S=F_t(+\infty)$. For $a\le0$ we have $S=\infty$. For $a>0$, integration gives
+\begin{equation}\label{ends}
+ a^2 F_t(u)=t-(t+au)e^{-au},\qquad
+ R=\frac{e^a-t}{a^2},\qquad S=\frac{t}{a^2}.
+\end{equation}
+Thus $R<S$ exactly when $t<\tau$.
+
+\paragraph{Necessity.}
+The inverse continues analytically along $(-R,S)$. As $x$ decreases to $-R$, $y$ tends to $-1$ and $y'=e^{ay}/(1+y)$ tends to infinity. The derivative of $e^{by}$ also diverges since $be^{by}$ tends to $be^{-b}>0$. Each Taylor series therefore has a finite radius $\rho\le R$.
+
+If $R<S$, the function is analytic at $\rho$. This rules out eventually nonnegative coefficients by Pringsheim's argument. Indeed, subtract a polynomial so the remaining coefficients $c_n$ are nonnegative. The Taylor coefficient at $\rho$ of degree $k$ is then $\sum_{n\ge k}\binom nk c_n\rho^{n-k}$, by taking increasing real limits of the derivatives from below. For small $h>0$ the Taylor series there converges at $\rho+h$. Summing the nonnegative terms in the opposite order gives $\sum_n c_n(\rho+h)^n<\infty$, a contradiction.
+
+\paragraph{Sufficiency.}
+Suppose $R\ge S$, so $a>0$. With $z=a^2x$ and $w=t+ay$, set
+\[
+ D(w)=t-we^{t-w},\qquad D(w(z))=z,\qquad w(0)=t .
+\]
+Since $D'(t)=a$, changing variables in the Cauchy integral for $w'(z)$ gives, for $n\ge1$,
+\begin{equation}\label{res}
+ n[z^n]w(z)=\operatorname*{Res}_{w=t} D(w)^{-n}.
+\end{equation}
+We evaluate this residue on a contour chosen to separate the two real endpoints.
+
+For $w=u+iv$ with $0<v<2\pi$, the imaginary part of $D$ is $e^{t-u}(u\sin v-v\cos v)$. It vanishes precisely on the two arcs
+\[
+ w=v\cot v+iv,\quad 0<v<\pi\ \text{or}\ \pi<v<2\pi .
+\]
+On them write
+\[
+ d(v)=D(v\cot v+iv)=t-e^{t-v\cot v}\frac{v}{\sin v}.
+\]
+On the first arc $v\cot v<1$ and $v/\sin v>1$, so $d(v)<t-e^a\le-t$. On the second arc $d(v)>t$. Consequently there are no nonreal zeros in $|\operatorname{Im}w|<2\pi$, by conjugation. On the real axis $D'(u)=(u-1)e^{t-u}$, so $t$ is the only real zero to the right of $1$.
+
+Truncate both arcs to $|u|\le M$ for $M>t$. The real part $v\cot v$ decreases strictly on each arc since its derivative is $(\sin v\cos v-v)/\sin^2 v<0$. It runs from $1$ to $-\infty$ on the first and from $+\infty$ to $-\infty$ on the second. For positive orientation start at the reflection of the point on the second arc with $u=M$, go up at $u=M$ to the second arc, follow it to the left, descend at $u=-M$ to the first arc and follow that arc to $1$. Return by reflection of the upper arcs and left segment in reverse order. This simple contour encloses exactly the interval $(1,M)$ on the real axis and hence only the pole at $t$.
+
+The two left segments have bounded length and $|D|\ge M e^{t+M}-t$ there. On the right segment $D\to t$ uniformly and the length tends to $2\pi$. The upper and lower arc integrals combine to twice $i$ times the imaginary part of the upper integrals. Since $d(v)$ is real, that imaginary part integrates $d(v)^{-n}\,dv$, with $v$ decreasing on the first arc and increasing on the second. Both integrands are bounded by $t^{-n}$ in absolute value. Passing to the limit gives
+\begin{equation}\label{moments}
+ n[z^n]w(z)=t^{-n}
+ +\frac1\pi\int_\pi^{2\pi}d(v)^{-n}\,dv
+ -\frac1\pi\int_0^\pi d(v)^{-n}\,dv .
+\end{equation}
+The middle term is positive. The last integral divided by $\pi$ has magnitude at most $t^{-n}$, even at equality $R=S$. Hence $[x^n]y=a^{2n-1}[z^n]w(z)>0$. Expanding $\exp(by)$ gives strict positivity from the term $by$ alone. This proves Theorem~\ref{main}.
+
+\section{The first failure at the proposed endpoint}
+
+\begin{proposition}
+At $t=8/3$, the coefficients of $G$ in degrees $0$ through $719$ are positive and $[x^{720}]G<0$.
+\end{proposition}
+
+\begin{proof}
+In the normalization of \cite[Example]{hanna}, $a(j)=j!\,3^j[x^j]G$.
+Now set $t=8/3$, $B=\exp(8y/3)/(1+y)$ and $V=\exp(5y/3)/(3(1+y)^2)$. From \eqref{inverse} and the product rule, $G'=B$ and
+\[
+ y'=3(1+y)V,\qquad B'=BV(5+8y),\qquad V'=V^2(-1+5y).
+\]
+In fact $B'/B=(8/3-1/(1+y))y'$ and $V'/V=(5/3-2/(1+y))y'$, giving the latter two identities. For the polynomial variable $X$, define $Q_0(X)=1$ and, for $n\ge 0$,
+\begin{equation}\label{eq:rec}
+ Q_{n+1}(X)=\bigl(5-n+(5n+8)X\bigr)Q_n(X)+3(1+X)Q_n'(X).
+\end{equation}
+Then $G^{(n+1)}=BV^n Q_n(y)$. The base case is $G'=B$; differentiating the expression for $G^{(n+1)}$ and factoring out $BV^{n+1}$ gives $(5+8y+n(-1+5y))Q_n(y)+3(1+y)Q_n'(y)$, exactly the recurrence. Evaluating at $x=0$, where $(y,B,V)=(0,1,1/3)$, yields
+\begin{equation}\label{eq:coef}
+ (n+1)!\,[x^{n+1}]G=3^{-n}Q_n(0),\qquad a(n+1)=3Q_n(0).
+\end{equation}
+
+For the finite sign calculation, write $q_{n,j}=[X^j]Q_n$, set entries outside $0\le j\le n$ to zero, and start with $q_{0,0}=1$. Equation \eqref{eq:rec} gives the integer update
+\begin{equation}\label{eq:rows}
+ q_{n+1,j}=(5-n+3j)q_{n,j}+(5n+8)q_{n,j-1}+3(j+1)q_{n,j+1}
+ \quad (0\le j\le n+1).
+\end{equation}
+Iteration gives $q_{n,0}>0$ for $0\le n\le718$ and $q_{719,0}<0$. The accompanying \texttt{check.py} reproduces every sign in this range using exact integers. Together with $[x^0]G=1$ and \eqref{eq:coef}, these signs prove the claim. In particular, the sequence terms are integers, all multiples of three in positive degrees.
+\end{proof}
+
+\section{The scaled equation}
+\begin{corollary}
+For $m>0$ and real $k$, the unique solution in $1+x\mathbb R[[x]]$ of
+\[
+ H(x)=\exp\!\left(H(x)^{-m}\int_0^x H(s)^k\,ds\right)
+\]
+has strictly positive coefficients in all degrees exactly when $k\ge m\tau$. Otherwise infinitely many coefficients are negative.
+\end{corollary}
+\begin{proof}
+Set $t=k/m$ and $G(x)=H(x/m)^m$. Taking logarithms and substituting $s=u/m$ in the integral gives \eqref{source}. The inverse substitution is $H(x)=G(mx)^{1/m}$. Apply Theorem~\ref{main}, since scaling by $m$ preserves signs.
+\end{proof}
+For $m=3$ this accounts for the negative coefficients at $k=7$ and corrects the conjecture in \cite{related} at $k=8$, which satisfies the proposed bound $8\ge\mathrm{A047399}(3)=6$ \cite{bound}. Su \cite[Proposition 9 and Theorem 11]{su} found the first negative degree $430$ and proved eventual strict alternation for $H$ at $(3,8)$. The degree $720$ in Proposition~2 concerns the rescaled cube.
+
+\paragraph{Verification scope.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/3edfd529a05b4ce8bd3ac066904fe2c56ad0035c/D5/S1/Recurrence/Algebraic/HannaRealExponentPositivityRefutation.lean}{Lean formalization}, \texttt{result} proves the negation of the quantified conjecture using \texttt{source\_coefficient} for \eqref{eq:coef}'s ordinary coefficient identity and \texttt{Q\_negative} for $Q_{719}(0)<0$. Theorem~1 and Corollary~3 have written proofs. The least negative degree in Proposition~2 uses the finite integer check.
+
+\begin{thebibliography}{9}
+\bibitem{hanna} Paul D. Hanna, \emph{E.g.f. satisfies: $A(x)=\exp(1/A(x) * \mathrm{Integral}\ A(x)^{8/3}\,dx)$}, The On-Line Encyclopedia of Integer Sequences, A281186, 2017, revision 10, Name, Comments, Formula and Example fields. \url{https://oeis.org/A281186/internal}.
+\bibitem{related} Paul D. Hanna, OEIS A232692, revision 23, Name and Comments. \url{https://oeis.org/A232692/internal}.
+\bibitem{bound} OEIS A047399, revision 27, Data and Offset. \url{https://oeis.org/A047399/internal}.
+\bibitem{su} Lien-Hung Su, \emph{Coefficient Signs and Sharp Reflected Congruences for Nonlinear Exponential Fixed Points}, Zenodo, v1, 23 November 2026, sections 8--11, pp.~10--12. \url{https://doi.org/10.5281/zenodo.24399358}.
+\bibitem{gessel} Ira M. Gessel, \emph{Lagrange inversion}, \href{https://arxiv.org/abs/1609.05988v1}{arXiv:1609.05988v1}, p.~2, Theorem 2.1.1, (2.1.1). \url{https://doi.org/10.1016/j.jcta.2016.06.018}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
