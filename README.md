@@ -5,13 +5,15 @@
 Extending Su’s analysis of a related series (23 November 2026, Proposition 10), we correct the threshold in Hanna’s conjecture (OEIS A281186, revision 10, Comments) by comparing two real endpoints. All coefficients are nonnegative exactly for t ≥ τ, where τ is the unique solution of exp(τ−1) = 2τ above 1. The same threshold holds for every positive real power of the solution. At the proposed endpoint 8/3, the first negative coefficient occurs in degree 720.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25434056](https://doi.org/10.5281/zenodo.25434056)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25434055](https://doi.org/10.5281/zenodo.25434055)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [hanna-a281186-real-exponent-refutation](https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a281186-real-exponent-refutation?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/hanna-a281186-real-exponent-refutation?version=2
+Haobo Ma, Wenlin Zhang (2026). The sharp threshold in Hanna's positivity conjecture extends Su's sign analysis. Mathesis, version 2. https://doi.org/10.5281/zenodo.25434056
 
 ## Statement progress
 
